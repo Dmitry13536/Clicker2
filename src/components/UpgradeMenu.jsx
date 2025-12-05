@@ -1,6 +1,6 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ClickStrenght, Money } from "../atomsss";
-import { useAtom, useAtomValue, useSetAtom } from "jotai";
+import { useAtom, useSetAtom } from "jotai";
 
 function UpgradeMenu() {
   const [money, setMoney] = useAtom(Money);

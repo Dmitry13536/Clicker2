@@ -1,5 +1,4 @@
 import { useAtomValue, useSetAtom } from "jotai";
-import React from "react";
 import { ClickStrenght, Money } from "../atomsss";
 
 export default function ClickArea() {
