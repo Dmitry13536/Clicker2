@@ -24,7 +24,7 @@ jobs:
       - name: Build
         run: npm run build
       - name: List files after build
-        run: ls -la ./build 
+        run: ls -la ./dist 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
