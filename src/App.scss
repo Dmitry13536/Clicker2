@@ -1,0 +1,60 @@
+.clickarea{
+  background-color: aliceblue;
+  width: 40vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.monster{
+  width: 100px;
+  height: 60px;
+  background-color: rgb(255, 127, 127);
+}
+.island{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 60px;
+  background-color: aquamarine;
+}
+
+.container{
+  display: flex;
+}
+
+.Money{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  padding: 1em;
+  height: 2em;
+  color: white;
+  border: 6px solid brown
+}
+
+.upgrademenu {
+  display: flex;
+  flex-direction: column;
+}
+.upgrademenu--title {
+}
+.upgradecontainer {
+  display: flex;
+  
+}
+.upgrade--title {
+  margin-right: 1em;
+}
+.upgrade--cost {
+  margin-right: 1em;
+}
+.upgrade--add {
+  margin-right: 1em;
+}
